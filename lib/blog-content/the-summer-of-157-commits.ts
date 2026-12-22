@@ -60,7 +60,6 @@ export function getTheSummerOf157CommitsContent(): string {
       <li>Kotlin</li>
       <li>Spring Boot</li>
       <li>AWS Lambda</li>
-      <li>Amazon API Gateway</li>
       <li>AWS SAM</li>
       <li>Amazon EventBridge</li>
       <li>Gradle</li>
@@ -68,9 +67,6 @@ export function getTheSummerOf157CommitsContent(): string {
       <li>JDBI</li>
       <li>Flyway</li>
       <li>SQL Server</li>
-      <li>SendGrid</li>
-      <li>AWS Rekognition</li>
-      <li>Firebase Cloud Messaging</li>
       <li>Google Maps API</li>
     </ul>
 
@@ -91,24 +87,24 @@ export function getTheSummerOf157CommitsContent(): string {
       <li>Documentation: an endpoint audit, architecture decision records for the sprint, and a deployment guide for the v2.0 release.</li>
     </ul>
 
-    <p>By late August, my focus shifted to the business portal. Here is what companies can now do:</p>
+    <p>By late August, my focus shifted to the business portal:</p>
 
     <ul>
-      <li>Register and sign in. Each team member gets their own login and role, with a permission check on every endpoint.</li>
-      <li>Add members one by one or upload a CSV file, search through them, and manage their records.</li>
-      <li>View the product catalogue and premium rates, compare quote options, and create a policy once payment is made.</li>
-      <li>See dashboard statistics, recent policies, an activity feed, a notification bell, and policy documents in the vault.</li>
-      <li>Create and move claims through their stages. Renewals show when the next premium is due and when a policy will lapse.</li>
-      <li>Receive emails on every business event, sent to the company and to the Rubies team.</li>
+      <li>Sign up, sign in, and give each team member their own role and permissions.</li>
+      <li>Add members manually or upload a CSV, then search and manage them.</li>
+      <li>See products and prices, compare quotes, and create a policy after payment.</li>
+      <li>Track policies, claims, renewals, documents, and notifications from a dashboard.</li>
+      <li>Receive email updates for business events.</li>
     </ul>
 
-    <p>Because the portal takes money, I also worked on the payment side. Here are a few things we locked down:</p>
+    <p>Because the portal takes money, I also worked on the payment side and made a few things safer:</p>
 
     <ul>
-      <li>Bank webhooks are checked before the system acts on them.</li>
-      <li>The price charged is always the one the server works out, not the one sent by the client.</li>
-      <li>Payout name checks send the bank code.</li>
-      <li>Claims can only be seen by their owner, admin routes accept only admin tokens, and claims are only accepted for registered members.</li>
+      <li>Verify bank webhooks before acting on them.</li>
+      <li>Calculate prices on the server, not on the client.</li>
+      <li>Send the bank code when checking payout account names.</li>
+      <li>Keep claims private to their owners and restrict admin routes to admin tokens.</li>
+      <li>Only accept claims for registered members.</li>
     </ul>
 
     <p>In October, I also worked on:</p>
