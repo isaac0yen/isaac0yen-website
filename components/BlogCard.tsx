@@ -13,7 +13,7 @@ interface BlogCardProps {
 
 const BlogCard = ({ slug, title, excerpt, coverImage, date, readTime, category }: BlogCardProps) => {
   return (
-    <div className="bg-white overflow-hidden border-2 md:border-4 border-black hover:shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] md:hover:shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] transition-all duration-300">
+    <div className="flex h-full flex-col bg-white overflow-hidden border-2 md:border-4 border-black hover:shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] md:hover:shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] transition-all duration-300">
       <Link href={`/blog/${slug}`} className="block">
         <div className="relative h-40 md:h-48 w-full border-b-2 md:border-b-4 border-black bg-gray-100">
           {coverImage ? (

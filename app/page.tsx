@@ -152,18 +152,19 @@ export default function Home() {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div className="flex gap-4 overflow-x-auto snap-x snap-mandatory scroll-pl-4 -mx-4 px-4 pb-1 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden md:mx-0 md:grid md:grid-cols-2 md:gap-8 md:overflow-visible md:px-0 md:pb-0 lg:grid-cols-3">
             {getPrioritizedBlogPosts().slice(0, 3).map((post) => (
-              <BlogCard
-                key={post.id}
-                slug={post.slug}
-                title={post.title}
-                excerpt={post.excerpt}
-                coverImage={post.coverImage || ''}
-                date={post.date}
-                readTime={post.readTime}
-                category={post.category}
-              />
+              <div key={post.id} className="shrink-0 w-[78%] snap-start md:w-auto">
+                <BlogCard
+                  slug={post.slug}
+                  title={post.title}
+                  excerpt={post.excerpt}
+                  coverImage={post.coverImage || ''}
+                  date={post.date}
+                  readTime={post.readTime}
+                  category={post.category}
+                />
+              </div>
             ))}
           </div>
 

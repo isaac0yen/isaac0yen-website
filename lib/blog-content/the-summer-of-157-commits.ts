@@ -56,14 +56,22 @@ export function getTheSummerOf157CommitsContent(): string {
 
     <p>Both are written in Kotlin with Spring Boot and run on AWS. Working on them meant reading large existing codebases, following a strict review and release process, and handling rules that carry real money and real customers.</p>
 
-    <p>Here are some of the tools and technologies I used across both projects:</p>
-
     <ul>
-      <li><strong>Languages and frameworks:</strong> Kotlin, Spring Boot</li>
-      <li><strong>AWS:</strong> Lambda, API Gateway, SAM, Amazon EventBridge</li>
-      <li><strong>Build and CI:</strong> Gradle, Azure Pipelines</li>
-      <li><strong>Databases and migrations:</strong> JDBI, Flyway, SQL Server</li>
-      <li><strong>Integrations:</strong> SendGrid, AWS Rekognition, Firebase Cloud Messaging, Google Maps API</li>
+      <li>Kotlin</li>
+      <li>Spring Boot</li>
+      <li>AWS Lambda</li>
+      <li>Amazon API Gateway</li>
+      <li>AWS SAM</li>
+      <li>Amazon EventBridge</li>
+      <li>Gradle</li>
+      <li>Azure Pipelines</li>
+      <li>JDBI</li>
+      <li>Flyway</li>
+      <li>SQL Server</li>
+      <li>SendGrid</li>
+      <li>AWS Rekognition</li>
+      <li>Firebase Cloud Messaging</li>
+      <li>Google Maps API</li>
     </ul>
 
     <p>More importantly, I learned how insurance and financial rules actually turn into code. (Not like I didn't know before 😂)</p>
@@ -103,14 +111,14 @@ export function getTheSummerOf157CommitsContent(): string {
       <li>Claims can only be seen by their owner, admin routes accept only admin tokens, and claims are only accepted for registered members.</li>
     </ul>
 
-    <p>October covered a few more things:</p>
+    <p>In October, I also worked on:</p>
 
     <ul>
-      <li><strong>KYC consent:</strong> customers must agree to the terms before buying Rubies Shield or Motorcycle and Tricycle cover, and the system records which version they agreed to.</li>
-      <li><strong>Concurrency checks:</strong> a payment cannot collide with a renewal or activate a policy for an empty sheet.</li>
-      <li><strong>Email templates:</strong> eight emails and the database-backed templates moved into template files in the repository, with escaped placeholders.</li>
-      <li><strong>Claims:</strong> a form upload for B2B claims with incident date validation.</li>
-      <li><strong>Virtual account numbers:</strong> a seven-day maximum expiry period.</li>
+      <li>Customers must agree to the terms before buying Rubies Shield or Motorcycle and Tricycle cover, and the system records which version they agreed to.</li>
+      <li>A payment cannot collide with a renewal or activate a policy for an empty sheet.</li>
+      <li>Eight emails and the database-backed templates moved into template files in the repository, with escaped placeholders.</li>
+      <li>Added a form upload for B2B claims with incident date validation.</li>
+      <li>Added a seven-day maximum expiry period for virtual account numbers.</li>
     </ul>
 
     <h2>FSDH Custody: when the system is already live</h2>
@@ -182,7 +190,7 @@ export function getTheSummerOf157CommitsContent(): string {
     <ul>
       <li>Hosted an AI workshop organized by <a href="https://fusevarsity.com" target="_blank" rel="noopener noreferrer">FUSE Varsity</a>.</li>
       <li>Showed up for my startup's exhibition at GITEX Nigeria.</li>
-      <li>Got elected as Software Director for the Information Technology Students Association (ITSA).</li>
+      <li>Got elected as Software Director for the <a href="https://itsa-unilorin.com/" target="_blank" rel="noopener noreferrer">Information Technology Students Association (ITSA)</a>.</li>
       <li>Watched <a href="https://mygenius.ng" target="_blank" rel="noopener noreferrer">mygenius.ng</a> launch more features for our 1,000+ users.</li>
       <li>Built and launched <a href="https://jola.fusevarsity.com" target="_blank" rel="noopener noreferrer">jola.fusevarsity.com</a>.</li>
       <li>Attended events, spoke at two others, and somehow still made it to the office.</li>
