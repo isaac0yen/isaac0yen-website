@@ -41,11 +41,17 @@ const speakingItems: SpeakingItem[] = [
     id: 'kwara-ai-summit-2',
     title: 'Kwara AI Summit 2.0',
     media: 'image',
-    src: '/assets/speaking/kwara-ai-summit/title-slide.webp',
-    width: 1600,
+    src: '/assets/speaking/kwara-ai-summit/close-up-cover.webp',
+    width: 908,
     height: 1135,
-    alt: "Isaac Oyeniyi on stage beside a screen showing his Kwara AI Summit 2.0 session slide, 'Build and Test Your First AI Agent'",
+    alt: 'Close-up of Isaac holding a microphone during his Kwara AI Summit 2.0 session against a blue summit backdrop',
     images: [
+      {
+        src: '/assets/speaking/kwara-ai-summit/close-up.webp',
+        width: 1600,
+        height: 1135,
+        alt: 'Close-up of Isaac holding a microphone during his Kwara AI Summit 2.0 session against a blue summit backdrop',
+      },
       {
         src: '/assets/speaking/kwara-ai-summit/title-slide.webp',
         width: 1600,
@@ -69,12 +75,6 @@ const speakingItems: SpeakingItem[] = [
         width: 1600,
         height: 1135,
         alt: 'Isaac speaking on the Kwara AI Summit 2.0 stage beside a Demo QR code on the screen and a live projection of himself',
-      },
-      {
-        src: '/assets/speaking/kwara-ai-summit/close-up.webp',
-        width: 1600,
-        height: 1135,
-        alt: 'Close-up of Isaac holding a microphone during his Kwara AI Summit 2.0 session against a blue summit backdrop',
       },
     ],
     role: 'Speaker',
