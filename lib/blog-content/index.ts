@@ -9,3 +9,4 @@ export { getImgstatContextContent } from './imgstat-context';
 export { getImgstatV2Content } from './imgstat-v2';
 export { getDepartmentalOperationsDigitalizationContent } from './departmental-operations-digitalization';
 export { getTheLossTheWinAndTheStageContent } from './the-loss-the-win-and-the-stage';
+export { getTheSummerOf157CommitsContent } from './the-summer-of-157-commits';

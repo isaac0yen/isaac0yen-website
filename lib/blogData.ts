@@ -9,7 +9,8 @@ import {
   getImgstatContextContent,
   getImgstatV2Content,
   getDepartmentalOperationsDigitalizationContent,
-  getTheLossTheWinAndTheStageContent
+  getTheLossTheWinAndTheStageContent,
+  getTheSummerOf157CommitsContent
 } from './blog-content';
 
 export interface BlogPost {
@@ -37,6 +38,18 @@ export const blogPosts: BlogPost[] = [
     date: 'Dec 22, 2026',
     readTime: '4 min read',
     tags: ['Building', 'FUSE', 'FUSELearn', 'AI', 'Startups', 'Speaking']
+  },
+  {
+    id: '11',
+    category: 'Technology',
+    slug: 'the-summer-of-157-commits',
+    title: 'The Summer of 157 Commits',
+    excerpt: 'My SIWES at QuCoon: Lagos traffic, learning Kotlin during exams, two backend systems, and becoming five times the engineer I was when I started.',
+    content: getTheSummerOf157CommitsContent(),
+    coverImage: '/assets/blog/the-summer-of-157-commits/last-day-team.webp',
+    date: 'Nov 22, 2026',
+    readTime: '7 min read',
+    tags: ['SIWES', 'Internship', 'QuCoon', 'Kotlin', 'Backend', 'AWS', 'Growth']
   },
   {
     id: '9',
