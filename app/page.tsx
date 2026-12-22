@@ -62,12 +62,13 @@ export default function Home() {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div className="flex gap-4 overflow-x-auto snap-x snap-mandatory scroll-pl-4 -mx-4 px-4 pb-1 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden md:mx-0 md:grid md:grid-cols-2 md:gap-8 md:overflow-visible md:px-0 md:pb-0 lg:grid-cols-3">
             {["My Genius", "Fuse Varsity", "Qucoon"]
               .map(name => workExperiences.find(exp => exp.companyName === name))
               .filter((experience): experience is NonNullable<typeof experience> => Boolean(experience))
               .map((experience, index) => (
-                <div key={index} className="bg-white overflow-hidden border-2 border-black hover:bg-gray-50 transition duration-300">
+                <div key={index} className="shrink-0 w-[78%] snap-start md:w-auto">
+                <div className="h-full bg-white overflow-hidden border-2 border-black hover:bg-gray-50 transition duration-300">
                   <div className="relative h-48 w-full border-b-2 border-black">
                     <Image
                       src={experience.imageSrc}
@@ -98,6 +99,7 @@ export default function Home() {
                       </Link>
                     )}
                   </div>
+                </div>
                 </div>
               ))}
           </div>          <div className="text-center mt-10">

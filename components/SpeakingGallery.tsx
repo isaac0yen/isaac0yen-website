@@ -38,7 +38,10 @@ const BTN_PRIMARY = `${BTN_BASE} bg-black text-white hover:bg-white hover:text-b
 export default function SpeakingGallery({ items, layout }: GalleryProps) {
   const dialogRef = useRef<HTMLDialogElement>(null);
   const [index, setIndex] = useState<number | null>(null);
+  const [slide, setSlide] = useState(0);
   const item = index === null ? null : items[index];
+  const slides = item?.images && item.images.length > 0 ? item.images : null;
+  const currentImage = slides ? slides[Math.min(slide, slides.length - 1)] : item;
   const { wrapper, cell } = LAYOUT[layout];
 
   useEffect(() => {
@@ -55,15 +58,26 @@ export default function SpeakingGallery({ items, layout }: GalleryProps) {
     };
   }, [index]);
 
-  const step = (dir: 1 | -1) =>
-    setIndex((i) => (i === null ? i : (i + dir + items.length) % items.length));
+  const openEvent = (i: number) => {
+    setSlide(0);
+    setIndex(i);
+  };
+  const stepEvent = (dir: 1 | -1) => {
+    if (index === null) return;
+    setSlide(0);
+    setIndex((index + dir + items.length) % items.length);
+  };
+  const stepSlide = (dir: 1 | -1) => {
+    if (!slides) return;
+    setSlide((s) => (s + dir + slides.length) % slides.length);
+  };
 
   return (
     <>
       <div className={wrapper}>
         {items.map((it, i) => (
           <div key={it.id} className={cell}>
-            <SpeakingCard item={it} dense={layout === 'gallery'} onOpen={() => setIndex(i)} />
+            <SpeakingCard item={it} dense={layout === 'gallery'} onOpen={() => openEvent(i)} />
           </div>
         ))}
       </div>
@@ -76,10 +90,18 @@ export default function SpeakingGallery({ items, layout }: GalleryProps) {
           if (e.target === e.currentTarget) setIndex(null); // click on the backdrop
         }}
         onKeyDown={(e) => {
-          if (e.key === 'ArrowRight') step(1);
-          if (e.key === 'ArrowLeft') step(-1);
+          if (e.key === 'ArrowRight') {
+            if (slides) stepSlide(1);
+            else stepEvent(1);
+          }
+          if (e.key === 'ArrowLeft') {
+            if (slides) stepSlide(-1);
+            else stepEvent(-1);
+          }
         }}
-        className="m-auto max-h-[94vh] w-[min(94vw,34rem)] overflow-auto border-2 border-black bg-white p-0 text-black backdrop:bg-black/75"
+        className={`m-auto max-h-[94vh] overflow-auto border-2 border-black bg-white p-0 text-black backdrop:bg-black/75 ${
+          slides ? 'w-[min(94vw,52rem)]' : 'w-[min(94vw,34rem)]'
+        }`}
       >
         {item && (
           <div>
@@ -91,10 +113,10 @@ export default function SpeakingGallery({ items, layout }: GalleryProps) {
               <span className="order-1 mr-auto pl-1 text-sm text-gray-600">
                 {(index ?? 0) + 1} / {items.length}
               </span>
-              <button type="button" onClick={() => step(-1)} aria-label="Previous" className={`${BTN} order-2`}>
+              <button type="button" onClick={() => stepEvent(-1)} aria-label="Previous event" className={`${BTN} order-2`}>
                 &lsaquo; Prev
               </button>
-              <button type="button" onClick={() => step(1)} aria-label="Next" className={`${BTN} order-2`}>
+              <button type="button" onClick={() => stepEvent(1)} aria-label="Next event" className={`${BTN} order-2`}>
                 Next &rsaquo;
               </button>
             </div>
@@ -113,15 +135,45 @@ export default function SpeakingGallery({ items, layout }: GalleryProps) {
                   <source src={item.src} type="video/mp4" />
                 </video>
               ) : (
-                <Image
-                  key={item.id}
-                  src={item.src}
-                  alt={item.alt}
-                  width={item.width}
-                  height={item.height}
-                  sizes="(min-width: 640px) 34rem, 94vw"
-                  className="mx-auto block h-auto max-h-[68vh] w-auto max-w-full"
-                />
+                currentImage && (
+                  <Image
+                    key={currentImage.src}
+                    src={currentImage.src}
+                    alt={currentImage.alt}
+                    width={currentImage.width}
+                    height={currentImage.height}
+                    sizes="(min-width: 640px) 52rem, 94vw"
+                    className="mx-auto block h-auto max-h-[68vh] w-auto max-w-full"
+                  />
+                )
+              )}
+
+              {slides && slides.length > 1 && (
+                <div className="mt-2 flex items-center justify-center gap-2">
+                  <button type="button" onClick={() => stepSlide(-1)} aria-label="Previous image" className={BTN}>
+                    &lsaquo;
+                  </button>
+                  <div className="flex items-center gap-1.5">
+                    {slides.map((s, i) => (
+                      <button
+                        key={s.src}
+                        type="button"
+                        onClick={() => setSlide(i)}
+                        aria-label={`Show image ${i + 1} of ${slides.length}`}
+                        aria-current={i === slide ? 'true' : undefined}
+                        className={`h-2.5 w-2.5 border border-black transition ${
+                          i === slide ? 'bg-black' : 'bg-white hover:bg-gray-300'
+                        }`}
+                      />
+                    ))}
+                  </div>
+                  <button type="button" onClick={() => stepSlide(1)} aria-label="Next image" className={BTN}>
+                    &rsaquo;
+                  </button>
+                  <span className="ml-1 text-xs text-gray-600">
+                    {slide + 1} / {slides.length}
+                  </span>
+                </div>
               )}
             </div>
 

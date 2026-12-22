@@ -8,6 +8,13 @@
 // browser reserve the right space before the file loads, so there is no layout jump.
 // If you swap a file for a different size, re-run imgstat and update these.
 
+export interface SpeakingImage {
+  src: string;
+  width: number;
+  height: number;
+  alt: string;
+}
+
 export interface SpeakingItem {
   id: string;
   title: string;
@@ -16,6 +23,8 @@ export interface SpeakingItem {
   width: number;
   height: number;
   alt: string;
+  /** Multi-image event: when present the viewer shows these as a slideshow (src above is the card cover). */
+  images?: SpeakingImage[];
   /** Video only: still frame shown before playing. */
   poster?: string;
   /** What I did there, e.g. Instructor, Facilitator, Host. */
@@ -28,6 +37,52 @@ export interface SpeakingItem {
 }
 
 const speakingItems: SpeakingItem[] = [
+  {
+    id: 'kwara-ai-summit-2',
+    title: 'Kwara AI Summit 2.0',
+    media: 'image',
+    src: '/assets/speaking/kwara-ai-summit/title-slide.webp',
+    width: 1600,
+    height: 1135,
+    alt: "Isaac Oyeniyi on stage beside a screen showing his Kwara AI Summit 2.0 session slide, 'Build and Test Your First AI Agent'",
+    images: [
+      {
+        src: '/assets/speaking/kwara-ai-summit/title-slide.webp',
+        width: 1600,
+        height: 1135,
+        alt: "Isaac Oyeniyi standing on stage beside a screen showing his Kwara AI Summit 2.0 session slide, 'Build and Test Your First AI Agent', with his portrait and name",
+      },
+      {
+        src: '/assets/speaking/kwara-ai-summit/stage-wide.webp',
+        width: 1600,
+        height: 1135,
+        alt: 'Wide shot of the Kwara AI Summit 2.0 stage with Isaac speaking to a seated audience and a Demo QR code on the big screen',
+      },
+      {
+        src: '/assets/speaking/kwara-ai-summit/walking-demo.webp',
+        width: 1600,
+        height: 1135,
+        alt: 'Isaac walking across the stage with a microphone during his session at Kwara AI Summit 2.0',
+      },
+      {
+        src: '/assets/speaking/kwara-ai-summit/demo-qr.webp',
+        width: 1600,
+        height: 1135,
+        alt: 'Isaac speaking on the Kwara AI Summit 2.0 stage beside a Demo QR code on the screen and a live projection of himself',
+      },
+      {
+        src: '/assets/speaking/kwara-ai-summit/close-up.webp',
+        width: 1600,
+        height: 1135,
+        alt: 'Close-up of Isaac holding a microphone during his Kwara AI Summit 2.0 session against a blue summit backdrop',
+      },
+    ],
+    role: 'Speaker',
+    date: 'Dec 18, 2026',
+    venue: 'UNILORIN Innovation Hub',
+    organizer: 'Ilorin Innovation Hub, with UNILORIN Innovation Hub',
+    description: 'Agentic AI & local LLMs: building and testing your first AI agent.',
+  },
   {
     id: 'kwasu-hult-prize-founders-masterclass',
     title: 'Founders Masterclass Series',
