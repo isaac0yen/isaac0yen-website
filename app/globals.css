@@ -97,4 +97,51 @@
     font-family: Georgia, 'Times New Roman', serif;
     @apply text-sm text-gray-500 italic;
   }
+
+  .blog-prose .link-dropdown {
+    position: relative;
+    display: inline-block;
+  }
+
+  .blog-prose .link-dropdown-caret {
+    font-size: 0.8em;
+    color: inherit;
+  }
+
+  .blog-prose .link-dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    z-index: 30;
+    min-width: 9rem;
+    margin-top: 0.35rem;
+    padding: 0.35rem;
+    border: 1px solid #d1d5db;
+    border-radius: 0.5rem;
+    background: #ffffff;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  }
+
+  .blog-prose .link-dropdown:hover .link-dropdown-menu,
+  .blog-prose .link-dropdown:focus-within .link-dropdown-menu {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .blog-prose .link-dropdown-menu a {
+    display: block;
+    padding: 0.35rem 0.5rem;
+    border-radius: 0.25rem;
+    color: #374151;
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 0.9rem;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+
+  .blog-prose .link-dropdown-menu a:hover {
+    background: #f3f4f6;
+    color: #000000;
+  }
 }

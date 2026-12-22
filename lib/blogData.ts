@@ -34,7 +34,7 @@ export const blogPosts: BlogPost[] = [
     title: 'The Loss, the Win, and the Stage',
     excerpt: 'I pitched FUSE in Ibadan and we didn\'t get selected. About a week later, FUSELearn won ₦50 million. Then I went back to Ilorin to talk about building AI agents.',
     content: getTheLossTheWinAndTheStageContent(),
-    coverImage: '/assets/speaking/kwara-ai-summit/title-slide.webp',
+    coverImage: '/assets/blog/the-loss-the-win-and-the-stage/unilorin-vc-recognition.webp',
     date: 'Dec 22, 2026',
     readTime: '4 min read',
     tags: ['Building', 'FUSE', 'FUSELearn', 'AI', 'Startups', 'Speaking']
