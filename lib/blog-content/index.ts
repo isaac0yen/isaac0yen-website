@@ -8,3 +8,4 @@ export { getBuildingAProductContent } from './building-a-product';
 export { getImgstatContextContent } from './imgstat-context';
 export { getImgstatV2Content } from './imgstat-v2';
 export { getDepartmentalOperationsDigitalizationContent } from './departmental-operations-digitalization';
+export { getTheLossTheWinAndTheStageContent } from './the-loss-the-win-and-the-stage';

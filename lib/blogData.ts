@@ -8,7 +8,8 @@ import {
   getBuildingAProductContent,
   getImgstatContextContent,
   getImgstatV2Content,
-  getDepartmentalOperationsDigitalizationContent
+  getDepartmentalOperationsDigitalizationContent,
+  getTheLossTheWinAndTheStageContent
 } from './blog-content';
 
 export interface BlogPost {
@@ -25,6 +26,18 @@ export interface BlogPost {
 }
 
 export const blogPosts: BlogPost[] = [
+  {
+    id: '10',
+    category: 'Technology',
+    slug: 'the-loss-the-win-and-the-stage',
+    title: 'The Loss, the Win, and the Stage',
+    excerpt: 'I pitched FUSE in Ibadan and we didn\'t get selected. About a week later, FUSELearn won ₦50 million. Then I went back to Ilorin to talk about building AI agents.',
+    content: getTheLossTheWinAndTheStageContent(),
+    coverImage: '/assets/speaking/kwara-ai-summit/title-slide.webp',
+    date: 'Dec 22, 2026',
+    readTime: '4 min read',
+    tags: ['Building', 'FUSE', 'FUSELearn', 'AI', 'Startups', 'Speaking']
+  },
   {
     id: '9',
     category: 'Technology',
