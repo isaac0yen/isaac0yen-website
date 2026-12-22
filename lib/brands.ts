@@ -3,7 +3,7 @@
 // "Brands worked with" logos shown under the Career section.
 // ORDER MATTERS: it is the reading order, and it is tuned so wide wordmarks and tall
 // crests alternate. A multiple of 12 fills whole rows at 3, 4 and 6 columns. One more than a
-// multiple of 12 (13 now) is also handled: the last logo is centred on its own row.
+// multiple of 12 is also handled: the last logo is centred on its own row.
 // Any other count leaves a short last row that sits left-aligned.
 //
 // width/height are the real pixel dimensions of the files in public/assets/brands
@@ -38,6 +38,13 @@ const brands: Brand[] = [
     src: '/assets/brands/unilorin-innovation-hub.webp',
     width: 91,
     height: 120,
+  },
+  {
+    slug: 'ilorin-innovation-hub',
+    name: 'Ilorin Innovation Hub',
+    src: '/assets/brands/ilorin-innovation-hub.webp',
+    width: 280,
+    height: 118,
   },
   { slug: 'syllabux', name: 'Syllabux', src: '/assets/brands/syllabux.webp', width: 280, height: 65 },
   { slug: 'sapif', name: 'SAPIF', src: '/assets/brands/sapif.webp', width: 120, height: 120 },

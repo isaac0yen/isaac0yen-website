@@ -52,13 +52,6 @@ const Header = () => {
             Home
           </Link>
           <Link
-            href="/about"
-            className="font-medium text-black hover:text-gray-600 transition-colors duration-300"
-          >
-            About
-          </Link>
-
-          <Link
             href="/work"
             className="font-medium text-black hover:text-gray-600 transition-colors duration-300"
           >
@@ -100,14 +93,6 @@ const Header = () => {
               >
                 Home
               </Link>
-              <Link
-                href="/about"
-                className="text-black hover:text-gray-600 transition-colors duration-300 font-medium py-2"
-                onClick={() => setIsMenuOpen(false)}
-              >
-                About
-              </Link>
-
               <Link
                 href="/work"
                 className="text-black hover:text-gray-600 transition-colors duration-300 font-medium py-2"

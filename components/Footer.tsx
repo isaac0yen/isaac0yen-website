@@ -40,10 +40,6 @@ const Footer = () => {
                 <Link href="/" className="text-gray-300 hover:text-white hover:underline transition duration-300">
                   &gt; Home
                 </Link>
-                <Link href="/about" className="text-gray-300 hover:text-white hover:underline transition duration-300">
-                  &gt; About
-                </Link>
-
               </nav>
             </div>
 
@@ -81,7 +77,7 @@ const Footer = () => {
         <div className="mt-16 pt-8 border-t-2 border-white">
           <div className="flex flex-col md:flex-row justify-between items-center font-mono">
             <p className="text-gray-400 mb-4 md:mb-0 text-sm">&copy; {currentYear} Oyeniyi Isaac Inioluwa. All rights reserved.</p>
-            <p className="text-gray-400 text-sm">Built with Next.js &amp; Tailwind CSS</p>
+            <p className="text-gray-400 text-sm">I still don&apos;t like Next.js and you&apos;re only seeing it here because I didn&apos;t use server actions.</p>
           </div>
         </div>
       </div>
