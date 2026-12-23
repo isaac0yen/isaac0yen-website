@@ -18,9 +18,9 @@ export function getTheSummerOf157CommitsContent(): string {
 
     <p>QuCoon is a global technology and management consulting firm working across cloud, AI, custom software engineering, digital transformation, and more.</p>
 
-    <p>I got placed there through the University of Ilorin's Information Technology Students Association (ITSA) SIWES programme, and honestly, I couldn't wait to start.</p>
+    <p>I got placed there for my SIWES through the University of Ilorin's Information Technology Students Association (ITSA), and honestly, I couldn't wait to start.</p>
 
-    <p>There was just one small problem: the backend team worked in Kotlin, and I hadn't written Kotlin seriously before.</p>
+    <p>There was just one problem: the company worked with Kotlin, and I'm a Node.js guy.</p>
 
     <p>So I had to learn it months before resuming. Legit during my second-semester exam period. 😂</p>
 
