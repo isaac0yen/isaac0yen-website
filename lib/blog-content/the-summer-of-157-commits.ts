@@ -2,7 +2,7 @@ export function getTheSummerOf157CommitsContent(): string {
   return `<article class="blog-prose">
     <p>I thought I wanted a standard 9-5.</p>
 
-    <p>I had been working remotely as a software engineer for about four years, and I was genuinely looking forward to something different for my SIWES: an office, a team, a routine, the whole "normal job" experience.</p>
+    <p>I had been working remotely as a software engineer for about four years, and I was looking forward to something different for my SIWES: an office, a team, a routine, the whole "normal job" experience.</p>
 
     <p>Then Lagos reminded me that nothing is ever that simple. Why is Lagos so hard to move around? 😭</p>
 
@@ -12,13 +12,13 @@ export function getTheSummerOf157CommitsContent(): string {
 
     <p>Thirteen weeks, two backend systems, and <strong>157 commits</strong> later, I walked out five times the engineer I was when I walked in.</p>
 
-    <p>This is the story of that summer. The work. The traffic. The burnout. And everything else that happened at the same time.</p>
+    <p>This is the story of that summer: the work, the traffic, the burnout, and everything else that happened at the same time.</p>
 
     <h2>Before Day 1: Kotlin, during exams</h2>
 
     <p>QuCoon is a global technology and management consulting firm working across cloud, AI, custom software engineering, digital transformation, and more.</p>
 
-    <p>I got placed there for my SIWES through the University of Ilorin's Information Technology Students Association (ITSA), and honestly, I couldn't wait to start.</p>
+    <p>I got placed there for my SIWES through the University of Ilorin's Information Technology Students Association (ITSA), and I couldn't wait to start.</p>
 
     <p>There was just one problem: the company worked with Kotlin, and I'm a Node.js guy.</p>
 
@@ -171,15 +171,15 @@ export function getTheSummerOf157CommitsContent(): string {
 
     <p>Amazon EventBridge invokes the Lambda on a timetable, and a dispatcher routes each call to the right job: the end-of-day run, the daily safekeeping fee accrual, the monthly invoicing, and the backup trigger.</p>
 
-    <p>If an EventBridge rule is disabled or wrongly set up, the job simply does not run and no error is raised. That was a humbling lesson in checking infrastructure directly instead of assuming silence means everything is fine.</p>
+    <p>If an EventBridge rule is disabled or wrongly set up, the job simply does not run and no error is raised. I learned to check the infrastructure directly instead of assuming silence means everything is fine.</p>
 
     <p>I left handover notes for the things still open: a final end-of-day rerun, EventBridge rules to verify in the AWS console, withholding tax on equities, the SUKUK profit rate, and the backup snapshot stub.</p>
 
-    <p>A good engineer doesn't just finish their tasks. They make sure the next person knows what is left.</p>
+    <p>I didn't want the next person to guess what was left.</p>
 
     <h2>The summer that clashed with everything else</h2>
 
-    <p>Here is the part that made the summer feel unreal: SIWES was not the only thing happening.</p>
+    <p>The funny part is that SIWES wasn't the only thing happening that summer.</p>
 
     <p>While all of this was going on, I:</p>
 
@@ -197,7 +197,7 @@ export function getTheSummerOf157CommitsContent(): string {
       <figcaption class="blog-caption">At GITEX Nigeria with the <a href="https://www.linkedin.com/in/husseinah-abubakar-a573aa194/" target="_blank" rel="noopener noreferrer">Hussy</a> 🥹🤎 and <a href="https://www.linkedin.com/in/hassanat-abubakar-b708a1128/" target="_blank" rel="noopener noreferrer">Hassy</a> 🤍!</figcaption>
     </figure>
 
-    <p>Genuinely, I was tired and stressed out. I was working nonstop. 😂</p>
+    <p>I was tired and stressed out. I was working nonstop. 😂</p>
 
     <p>There were weeks where everything felt like it was happening at once, and I was just trying to keep up with all of it.</p>
 
@@ -205,9 +205,9 @@ export function getTheSummerOf157CommitsContent(): string {
 
     <h2>157 commits and five times the engineer</h2>
 
-    <p>If I had to point to what changed in me, it's not just the Kotlin or the Spring Boot.</p>
+    <p>What changed in me wasn't just the Kotlin or the Spring Boot.</p>
 
-    <p>It's that I now understand how a real engineering team ships software.</p>
+    <p>I now understand how a real engineering team ships software.</p>
 
     <p>I understand why code review matters.<br />
     I understand why financial and insurance rules need so much checking before release.<br />
@@ -217,7 +217,7 @@ export function getTheSummerOf157CommitsContent(): string {
 
     <p>Some of these things feel small until you work on a system where a wrong number or a wrong email affects real people.</p>
 
-    <p>I made 157 commits across two production-minded systems, and I ended up five times the engineer I was when I started. That is not me being dramatic. That is just what the work did to me.</p>
+    <p>I made 157 commits across two production-minded systems, and I ended up five times the engineer I was when I started. I'm not being dramatic. That's just what the work did to me.</p>
 
     <figure class="blog-figure">
       <img src="/assets/blog/the-summer-of-157-commits/last-day-team.webp" width="768" height="1020" alt="Isaac Oyeniyi with Oo Nwoye and Yinka Daramola at the QuCoon office on his last day of SIWES" class="w-full" />
@@ -228,7 +228,7 @@ export function getTheSummerOf157CommitsContent(): string {
 
     <p>I'm super grateful for everything I learned from you and for how good you are at your craft. You made the experience worth it.</p>
 
-    <p>You have really made me want to be a better engineer than I was, and honestly I'm in awe of you.</p>
+    <p>You've really made me want to be a better engineer than I was. I'm in awe of you.</p>
 
     <p>Thank you to <a href="https://www.linkedin.com/in/yinka-daramola1/" target="_blank" rel="noopener noreferrer">Yinka Daramola</a> for building the perfect place for growth and innovation. It was hard to keep up sometimes because the execution and speed are at a hundred, but it was an honour to be part of the team.</p>
 

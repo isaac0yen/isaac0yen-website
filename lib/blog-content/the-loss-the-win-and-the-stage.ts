@@ -23,7 +23,7 @@ export function getTheLossTheWinAndTheStageContent(): string {
 
     <p>I kept saying "everyone is building" like it was a mantra that day. 😂</p>
 
-    <p>It was genuinely encouraging to look around and realise the future of our ecosystem was sitting in that room: builders, innovators, and even people who were only just getting inspired to start.</p>
+    <p>It was encouraging to look around and realise the future of our ecosystem was sitting in that room: builders, innovators, and even people who were only just getting inspired to start.</p>
 
     <p>Being in that atmosphere reminded me why we do this.</p>
 
@@ -50,9 +50,9 @@ export function getTheLossTheWinAndTheStageContent(): string {
 
     <p>About a week later, at the <a href="https://svcg.education.gov.ng/" target="_blank" rel="noopener noreferrer">Student Venture Capital Grant</a> by the <a href="https://education.gov.ng/" target="_blank" rel="noopener noreferrer">Federal Ministry of Education</a>, FUSELearn was selected to receive ₦50 million.</p>
 
-    <p>Let me be honest: this came not long after we missed out on the ISF grant, and that timing mattered.</p>
+    <p>This came shortly after we missed out on the ISF grant, and that timing mattered.</p>
 
-    <p>It felt less like a victory lap and more like a reminder that the work is still the point. Someone, somewhere, could see what we were building even when the last room didn't say yes.</p>
+    <p>It didn't feel like a victory lap. It felt like a reminder that the work is still the point, and that someone could see what we were building even when the last room didn't say yes.</p>
 
     <figure class="blog-figure">
       <img src="/assets/blog/the-loss-the-win-and-the-stage/fuselearn-team.webp" width="1280" height="1706" alt="Isaac Oyeniyi and Hussy holding the FUSELearn Fifty Million Naira cheque" class="w-full" />
@@ -112,7 +112,7 @@ export function getTheLossTheWinAndTheStageContent(): string {
 
     <p>Ibadan didn't select us. The grant did. The summit gave me a room to share what we've learned.</p>
 
-    <p>None of those things happened in isolation, and none of them define us by themselves.</p>
+    <p>None of those things happened on their own, and none of them define us by themselves.</p>
 
     <p>If you're building and you just got a no, or you're in the quiet period between a pitch and an outcome you're hoping for: a no is not a verdict on the value of your venture.</p>
 
