@@ -46,6 +46,14 @@ const brands: Brand[] = [
     width: 280,
     height: 118,
   },
+  { slug: 'osteon-clinics', name: 'Osteon Clinics', src: '/assets/brands/osteon-clinics.webp', width: 280, height: 80 },
+  {
+    slug: 'tech-prompt',
+    name: 'Tech Prompt & Consultancy Ltd.',
+    src: '/assets/brands/tech-prompt.webp',
+    width: 280,
+    height: 102,
+  },
   { slug: 'syllabux', name: 'Syllabux', src: '/assets/brands/syllabux.webp', width: 280, height: 65 },
   { slug: 'sapif', name: 'SAPIF', src: '/assets/brands/sapif.webp', width: 120, height: 120 },
   // Last item: when the count leaves ONE logo alone on the final row (13, 25, ...), BrandsCloud centres it.
