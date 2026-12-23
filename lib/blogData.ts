@@ -46,7 +46,7 @@ export const blogPosts: BlogPost[] = [
     title: 'The Summer of 157 Commits',
     excerpt: 'My SIWES at QuCoon: Lagos traffic, learning Kotlin during exams, two backend systems, and becoming five times the engineer I was when I started.',
     content: getTheSummerOf157CommitsContent(),
-    coverImage: '/assets/blog/the-summer-of-157-commits/last-day-team.webp',
+    coverImage: '/assets/blog/the-summer-of-157-commits/last-day-team-cover.webp',
     date: 'Nov 22, 2026',
     readTime: '7 min read',
     tags: ['SIWES', 'Internship', 'QuCoon', 'Kotlin', 'Backend', 'AWS', 'Growth']

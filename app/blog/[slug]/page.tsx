@@ -193,18 +193,19 @@ export default async function BlogPostPage({ params }: { params: Params }) {
               </h2>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
+            <div className="flex gap-4 overflow-x-auto snap-x snap-mandatory scroll-pl-4 -mx-4 px-4 pb-1 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden md:mx-0 md:grid md:grid-cols-2 md:gap-8 md:overflow-visible md:px-0 md:pb-0 lg:grid-cols-3">
               {relatedPosts.map((relatedPost) => (
-                <BlogCard
-                  category={relatedPost.category}
-                  key={relatedPost.id}
-                  slug={relatedPost.slug}
-                  title={relatedPost.title}
-                  excerpt={relatedPost.excerpt}
-                  coverImage={relatedPost.coverImage}
-                  date={relatedPost.date}
-                  readTime={relatedPost.readTime}
-                />
+                <div key={relatedPost.id} className="shrink-0 w-[78%] snap-start md:w-auto">
+                  <BlogCard
+                    category={relatedPost.category}
+                    slug={relatedPost.slug}
+                    title={relatedPost.title}
+                    excerpt={relatedPost.excerpt}
+                    coverImage={relatedPost.coverImage}
+                    date={relatedPost.date}
+                    readTime={relatedPost.readTime}
+                  />
+                </div>
               ))}
             </div>
           </div>
